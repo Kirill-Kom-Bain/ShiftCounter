@@ -1,19 +1,20 @@
 package com.example.shiftcounter;
 
 public enum ShiftType {
-    FIRST ("Первая смена"),
-    SECOND ("Вторая смена"),
+    FIRST("Первая смена"),
+    SECOND("Вторая смена"),
     DAY("День"),
     NIGHT("Ночь"),
-    Split("Разрыв");
+    Split("Разрыв"),
+    DAY_OFF("Выходной");
 
     private final String shiftName;
 
-    ShiftType(String shiftName){
+    ShiftType(String shiftName) {
         this.shiftName = shiftName;
     }
-    public String getShiftName(){
+
+    public String getShiftName() {
         return this.shiftName;
     }
-
 }
